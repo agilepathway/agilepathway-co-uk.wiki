@@ -8,4 +8,5 @@ Advantages:
 
 This could be two related but separate blog articles actually.  One for the stories and one for the sub-tasks.
 Sub-tasks are bad because they encourage silos and hand-offs, and lead to less focus on business value.
-Add some examples.
+Add some examples.  Also leads to (sometimes considerably) more work being done than is needed.
+Quite often the culture is not great, and developers want to "just code".  This has disastrous effects.
