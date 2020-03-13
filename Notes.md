@@ -1,0 +1,1 @@
+* Use LinkedIn for comments on my articles?  Could add a link at the foot of every blog article to the corresponding LinkedIn post, saying "Join the discussion here"
