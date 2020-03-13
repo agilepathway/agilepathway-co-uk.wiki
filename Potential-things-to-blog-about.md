@@ -1,5 +1,4 @@
 
-***
 Potential things to blog about:
 
 * No technical stories, and no sub-tasks.  Just stories (and production bugs).  Everything should have business value, otherwise we shouldn't do it.  
@@ -13,6 +12,5 @@ Advantages:
   Add some examples.  Also leads to (sometimes considerably) more work being done than is needed.
   Quite often the culture is not great, and developers want to "just code".  This has disastrous effects.
 
-===
+***
 
-Next
