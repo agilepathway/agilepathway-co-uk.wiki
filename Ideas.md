@@ -4,4 +4,6 @@
   
   Maybe blog articles will come from a separate headless CMS
 
+  * Blog articles should be publicly versioned, so that people can see the history of my changes
+
 * Track the accelerate metrics
