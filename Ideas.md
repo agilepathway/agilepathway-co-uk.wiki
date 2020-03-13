@@ -3,3 +3,5 @@
 * Ensure that my website is properly structured as a blog - at the moment it's a portfolio site which is ok for MVP but not for when I start adding blog articles.
   
   Maybe blog articles will come from a separate headless CMS
+
+* Track the accelerate metrics
