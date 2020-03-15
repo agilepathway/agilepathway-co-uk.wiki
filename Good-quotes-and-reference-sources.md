@@ -11,3 +11,7 @@
 https://www.bbc.com/worklife/article/20200306-the-surprising-truth-about-finding-your-passion-at-work
 
 ***
+
+Difference between a workgroup and a team (I need to find the source)
+
+***
