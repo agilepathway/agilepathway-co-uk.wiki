@@ -1,1 +1,1 @@
-* `netlify api listSiteDeploys site_id`
+* `netlify api listSiteDeploys --data '{ "site_id": "123456"}'`
