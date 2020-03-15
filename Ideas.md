@@ -7,3 +7,5 @@
   * Blog articles should be publicly versioned, so that people can see the history of my changes
 
 * Track the accelerate metrics
+
+* Convert CI bash scripts to e.g. Python or Ruby or Go, and test them?
