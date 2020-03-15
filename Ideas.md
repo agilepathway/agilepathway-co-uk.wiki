@@ -9,3 +9,5 @@
 * Track the accelerate metrics
 
 * Convert CI bash scripts to e.g. Python or Ruby or Go, and test them?
+  - Upside: more testing equals more confidence, and bash scripts are brittle
+  - Downside: more complexity (having to have the language of choice installed etc)
