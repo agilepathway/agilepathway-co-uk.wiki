@@ -7,3 +7,7 @@
 [Uncle Bob Martin estimates that the number of programmers has doubled every five years](https://blog.cleancoder.com/uncle-bob/2014/06/20/MyLawn.html)
 
 ***
+
+https://www.bbc.com/worklife/article/20200306-the-surprising-truth-about-finding-your-passion-at-work
+
+***
