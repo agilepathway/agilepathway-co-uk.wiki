@@ -21,3 +21,7 @@ Difference between a workgroup and a team (I need to find the source)
 Rob Pike, creator of Go
 
 ***
+
+[Lots of great Go quotes](http://go-lang.cat-v.org/quotes)
+
+***
