@@ -15,3 +15,9 @@ https://www.bbc.com/worklife/article/20200306-the-surprising-truth-about-finding
 Difference between a workgroup and a team (I need to find the source)
 
 ***
+
+[The key point here is our programmers are Googlers, they’re not researchers. They’re typically, fairly young, fresh out of school, probably learned Java, maybe learned C or C++, probably learned Python. They’re not capable of understanding a brilliant language but we want to use them to build good software. So, the language that we give them has to be easy for them to understand and easy to adopt.](https://pote.io/blog/why-i-dont-use-go-fmt)
+
+Rob Pike, creator of Go
+
+***
