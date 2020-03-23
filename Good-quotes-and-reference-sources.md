@@ -25,3 +25,15 @@ Rob Pike, creator of Go
 [Lots of great Go quotes](http://go-lang.cat-v.org/quotes)
 
 ***
+
+***
+
+[Dr Edwards cites the Ebola outbreak as a good example of the scientific community responsibly speeding up certain parts of the sign-off process.
+
+“In the Ebola outbreak some years ago the story was that in less than a week people put together an emergency ethical approval proposal, it got sent to various people who all read it very quickly over the weekend and they concluded it was fine to go ahead.
+
+“A process that would normally take six months or a year is suddenly condensed down to a week. And that’s exactly what’s happened with this particular outbreak - people are primed and ready to say this is an emergency situation, normal rules can be condensed.
+
+“We still have the process in place but we’ve had a go and we’ve seen which bits can be cut. It’s this amazing acceleration.”](https://www.telegraph.co.uk/news/2020/03/21/uk-lacks-ability-mass-produce-coronavirus-vaccine-experts-warn/)
+
+***
