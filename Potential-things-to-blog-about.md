@@ -16,3 +16,9 @@ Advantages:
 ***
 
 Go - why it’s such a good choice.
+
+***
+
+Coronavirus and value stream mapping - cutting out waste
+
+***
