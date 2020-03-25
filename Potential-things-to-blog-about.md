@@ -19,6 +19,11 @@ Go - why it’s such a good choice.
 
 ***
 
+Go and JS (Gatsby) as the only languages, for everything (including e.g. replacing shell scripts)
+https://www.thoughtworks.com/insights/blog/praise-go-script-part-i
+
+***
+
 Coronavirus and value stream mapping - cutting out waste
 
 ***
