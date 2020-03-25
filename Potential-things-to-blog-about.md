@@ -25,5 +25,5 @@ https://www.thoughtworks.com/insights/blog/praise-go-script-part-i
 ***
 
 Coronavirus and value stream mapping - cutting out waste
-
+Might want to wait until the dust has settled before blogging this one, have a think
 ***
