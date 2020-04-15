@@ -16,6 +16,7 @@ Advantages:
 ***
 
 Go - why it’s such a good choice.
+* https://yourbasic.org/golang/advantages-over-java-python/
 
 ***
 
