@@ -34,3 +34,9 @@ Rob Pike, creator of Go
 “We still have the process in place but we’ve had a go and we’ve seen which bits can be cut. It’s this amazing acceleration.”](https://www.telegraph.co.uk/news/2020/03/21/uk-lacks-ability-mass-produce-coronavirus-vaccine-experts-warn/)
 
 ***
+
+> [ Maybe there will be four or five that we will build factories for even though in the end we may only use one or two of them. That compresses the time.](https://www.thetimes.co.uk/edition/news/saturday-interview-bill-gates-nvjqtt5fv)
+
+Bill Gates, talking about building covid vaccine factories
+
+***
