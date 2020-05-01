@@ -40,3 +40,9 @@ Rob Pike, creator of Go
 Bill Gates, talking about building covid vaccine factories
 
 ***
+
+> [Microsoft has seen two years' worth of digital transformation in just two months](https://www.business-standard.com/article/international/microsoft-sees-yearlong-digital-transformation-happen-in-2-months-nadella-120043000184_1.html)
+
+ Microsoft CEO Satya Nadella, talking during the Covid crisis in April 2020
+
+***
