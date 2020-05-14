@@ -34,3 +34,11 @@ Might want to wait until the dust has settled before blogging this one, have a t
 
 [Ed Conway’s great article](https://www.thetimes.co.uk/edition/comment/banks-are-blaming-eu-for-their-loan-failures-08dwsdv06) about the petty bureaucracy with the covid bank loans
 ***
+
+Outside-in testing
+
+Focus on the many benefits it brings:  
+
+- ensures developers have customer focus and a value-driven approach (e.g. makes it far less likely that they will go rogue and build something way more complicated than it needs to be.  The customer value becomes the thing that gives them purpose.  Otherwise the developers may only pay lip-service to the business value, and instead build something interesting technically to give them their fulfillment.
+
+***
