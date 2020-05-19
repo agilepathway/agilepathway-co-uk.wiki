@@ -58,11 +58,11 @@ Good news is that you can still get them to care about value and the bigger pict
 - map out their view of the team’s current workflow, their own position within it, and how long each stage takes, roughly (i.e. value stream mapping, but don’t call it that straightaway when engaging with the team, as using jargon is not going to help your first impression with them)
 - map out the bigger picture behind some of the work that the team currently does (i.e. story mapping, but don’t call it that straightaway, for the same reason as the value stream mapping).
 
-Do all of these things collaboratively with the team using paper, post-its, tables, walls, whiteboards.
+Do all of these things collaboratively with the team using paper, post-its, tables, walls, whiteboards.  To start with I like each team member to do it individually, and then do it together (sometimes gradually, using a technique like 1-2-4-all - but again, avoid the jargon if you do this, just do it). You can use your expertise in this way to subtly introduce the team to what collaborative work _feels_ like in this way, by having them _do_ it with you.  And by doing the things above the team will also experience the benefits of __them__ (the team) visualising their work: by seeing the bigger picture in an active way they will then start to see all sorts of potential improvements.  This is gold dust and is exactly what you’re there for as a coach: to have the team sustainably and continuously care about improving.
 
 Go very easy on the stand-ups to start with, either by not attending at all, or attending and just listening.
 
-If you try to “fix” the stand-ups before doing collaborative
+If you try to “fix” the stand-ups rather than doing collaborative work with the team, you won’t be working _with_ them.  They won’t really engage with what you suggest.  Always do things with people, not for them. 
 
 
 
