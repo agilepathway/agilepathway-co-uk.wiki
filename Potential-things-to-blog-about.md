@@ -42,3 +42,27 @@ Focus on the many benefits it brings:
 - ensures developers have customer focus and a value-driven approach (e.g. makes it far less likely that they will go rogue and build something way more complicated than it needs to be.  The customer value becomes the thing that gives them purpose.  Otherwise the developers may only pay lip-service to the business value, and instead build something interesting technically to give them their fulfillment.
 
 ***
+
+Why (when engaging with a team for the first time) starting with stand-ups, or trying to teach them the basics of an agile framework (e.g. Scrum, Kanban, etc etc) is likely to fail. 
+
+- psychological reaction is naturally going to be that change is being done to them, not with them
+- they may well think of you as the scrum police
+
+I’ve seen many coaches I work with fall into this trap, which is one reason why I’m blogging about it here.  It’s natural for coaches to want to make a positive impression (and demonstrate to whoever is sponsoring them that they can make a difference quickly), but there be dragons.  Good news is that you can still make a difference quickly.
+
+Much better to go very easy on the frameworks, and instead have one to ones with the team to get to know them. 
+Explain you’re on their side. Ask them plenty of questions, and listen (actively).
+Good news is that you can still get them to care about value and the bigger picture, by asking them to:
+
+- describe their current typical day 
+- map out their view of the team’s current workflow, their own position within it, and how long each stage takes, roughly (i.e. value stream mapping, but don’t call it that straightaway when engaging with the team, as using jargon is not going to help your first impression with them)
+- map out the bigger picture behind some of the work that the team currently does (i.e. story mapping, but don’t call it that straightaway, for the same reason as the value stream mapping).
+
+Do all of these things collaboratively with the team using paper, post-its, tables, walls, whiteboards.
+
+Go very easy on the stand-ups to start with, either by not attending at all, or attending and just listening.
+
+If you try to “fix” the stand-ups before doing collaborative
+
+
+
