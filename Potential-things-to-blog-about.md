@@ -41,6 +41,9 @@ Focus on the many benefits it brings:
 
 - ensures developers have customer focus and a value-driven approach (e.g. makes it far less likely that they will go rogue and build something way more complicated than it needs to be.  The customer value becomes the thing that gives them purpose.  Otherwise the developers may only pay lip-service to the business value, and instead build something interesting technically to give them their fulfillment.
 
+
+Explain why (in Go, for instance) considering the unit to be the package is a huge improvement on considering a struct or function to be the unit, **but** it’s still not “outside” enough.  Instead, write the first tests based on how the behavioru of the overall system you are building, from a user perspective.  Then only go lower than that if needed.
+
 ***
 
 Why (when engaging with a team for the first time) starting with stand-ups, or trying to teach them the basics of an agile framework (e.g. Scrum, Kanban, etc etc) is likely to fail. 
