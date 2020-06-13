@@ -52,3 +52,7 @@ Bill Gates, talking about building covid vaccine factories
 Rob Pike on Go (need to find the source)
 
 ***
+Good article on benefits of switching to Go
+https://getstream.io/blog/switched-python-go/
+
+***
